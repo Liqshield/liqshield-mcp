@@ -27,6 +27,8 @@ MCP-capable agent answer *"how risky is this leveraged trade?"* with measurement
 
 **Claude.ai / Claude Desktop:** Settings → Connectors → Add custom connector → `https://liqshield.com/mcp/` → sign in or create a free account → Allow. OAuth is detected automatically.
 
+**ChatGPT (Plus/Pro, developer mode):** Settings → Connectors → Advanced → Developer mode (or chatgpt.com/plugins → Add → Create MCP App) → Add custom MCP server → name `LiqShield`, URL `https://liqshield.com/mcp/`, authentication OAuth (auto-detected) → tick "I understand and want to continue" → Create → sign in or create a free account → Allow. Then enable the LiqShield plugin in a chat. Menu names may vary by plan and region.
+
 ## Or use a free API key (for scripts)
 
 1. Create a free account: https://liqshield.com/fp/register
